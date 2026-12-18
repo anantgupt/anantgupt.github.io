@@ -30,7 +30,7 @@ Anant Gupta is a Staff Engineer in the Modem Systems team at Qualcomm, Santa Cla
   *Anant Gupta, Upamanyu Madhow, Amin Arbabian, Ali Sadri *  
   IEEE Transactions on Signal Processing, 2019 · [PDF](https://wcsl.ece.ucsb.edu/sites/default/files/publications/gupta2019design_0.pdf) · [Code](https://github.com/anantgupt/SAASA)
 
-  * ** Super-resolution in position and velocity estimation for short-range mm-wave radar. **  
+* **Super-resolution in position and velocity estimation for short-range mm-wave radar.**  
   *Anant Gupta, Upamanyu Madhow, Amin Arbabian *  
   50th Asilomar Conference on Signals, Systems and Computers, 2016 · [PDF](https://wcsl.ece.ucsb.edu/sites/wcsl.ece.ucsb.edu/files/publications/asilomar16_final.pdf)
 
