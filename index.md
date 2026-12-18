@@ -7,7 +7,7 @@ title: Anant Gupta
   <img src="assets/avatar.jpg" alt="Anant Gupta">
   <div>
     <h1>Anant Gupta</h1>
-    <p><strong> Staff Modem Systems Engineer</strong> &middot; Qualcomm</p>
+    <p><strong>Staff Modem Systems Engineer</strong> &middot; Qualcomm</p>
     <div class="links">
       <a href="assets/CV.pdf">CV</a>
       <a href="https://scholar.google.com/citations?user=hPu1BYUAAAAJ&hl=en">Google Scholar</a>
